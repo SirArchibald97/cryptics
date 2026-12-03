@@ -15,9 +15,9 @@
 		solved:
 			'border-emerald-300 bg-emerald-50 text-emerald-700 dark:border-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300',
 		revealed:
-			'border-stone-300 bg-stone-100 text-stone-500 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-400',
+			'border-slate-300 bg-slate-100 text-slate-500 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-400',
 		unplayed:
-			'border-stone-200 bg-white text-stone-700 hover:border-amber-500 hover:shadow-sm dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200'
+			'border-slate-200 bg-white text-slate-700 hover:border-red-500 hover:shadow-sm dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200'
 	};
 </script>
 
@@ -34,11 +34,14 @@
 
 		{#if locked}
 			<div
-				class="{cellBase} border-dashed border-stone-200 bg-stone-50 text-stone-300 dark:border-stone-800 dark:bg-stone-900/40 dark:text-stone-700"
+				class="{cellBase} border-dashed border-slate-200 bg-slate-50 text-slate-300 dark:border-slate-800 dark:bg-slate-900/40 dark:text-slate-700"
 			>
 				<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-					<rect x="5" y="10.5" width="14" height="9" rx="2" />
-					<path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" />
+					<rect x="4" y="10" width="16" height="10" rx="1.5" />
+					<rect x="4" y="7" width="16" height="4" rx="1" />
+					<line x1="12" y1="7" x2="12" y2="20" />
+					<path d="M12 7c-1.5-3-5-3-5-1s2.5 1 5 1" />
+					<path d="M12 7c1.5-3 5-3 5-1s-2.5 1-5 1" />
 				</svg>
 				<span class="text-xs">{number}</span>
 			</div>
@@ -46,12 +49,12 @@
 			<a
 				href="/puzzle/{puzzle.id}"
 				class="{cellBase} {statusStyle[record?.status ?? 'unplayed']} {isToday
-					? 'ring-2 ring-amber-500 ring-offset-2 ring-offset-stone-50 dark:ring-offset-stone-950'
+					? 'ring-2 ring-red-500 ring-offset-2 ring-offset-slate-50 dark:ring-offset-slate-950'
 					: ''}"
 			>
 				{#if isToday}
 					<span
-						class="absolute -top-2 rounded-full bg-amber-600 px-1.5 py-0.5 text-[9px] font-bold tracking-wide text-white uppercase dark:bg-amber-500 dark:text-stone-950"
+						class="absolute -top-2 rounded-full bg-red-600 px-1.5 py-0.5 text-[9px] font-bold tracking-wide text-white uppercase dark:bg-red-500 dark:text-slate-950"
 					>
 						Today
 					</span>

@@ -119,22 +119,22 @@
 	}
 </script>
 
-<div class="mx-auto w-full max-w-xl rounded-2xl border border-stone-200 bg-white p-5 shadow-sm sm:p-7 dark:border-stone-800 dark:bg-stone-900">
+<div class="mx-auto w-full max-w-xl rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7 dark:border-slate-800 dark:bg-slate-900">
 	<div class="mb-4 flex flex-wrap items-center justify-between gap-2">
-		<p class="text-xs font-semibold uppercase tracking-wide text-stone-400 dark:text-stone-500">
+		<p class="text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">
 			No. {number} &middot; {formatDateLong(puzzle.id)}
 		</p>
-		<span class="rounded-full bg-stone-100 px-2.5 py-1 text-xs font-semibold text-stone-500 dark:bg-stone-800 dark:text-stone-400">
+		<span class="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-500 dark:bg-slate-800 dark:text-slate-400">
 			{hintsUsedDisplay} hint{hintsUsedDisplay === 1 ? '' : 's'} used
 		</span>
 	</div>
 
-	<p class="font-display text-2xl leading-snug font-medium text-stone-900 sm:text-3xl dark:text-stone-50">
+	<p class="font-display text-2xl leading-snug font-medium text-slate-900 sm:text-3xl dark:text-slate-50">
 		<HighlightedClue clue={puzzle.clue} highlights={displayHighlights} />
 	</p>
 
 	{#if finished}
-		<div class="mt-2 flex flex-wrap gap-3 text-xs text-stone-500 dark:text-stone-400">
+		<div class="mt-2 flex flex-wrap gap-3 text-xs text-slate-500 dark:text-slate-400">
 			{#each hintKinds as kind (kind)}
 				<span class="flex items-center gap-1.5">
 					<span class="h-2.5 w-2.5 rounded-full {HINT_DOT_COLORS[kind]}"></span>
@@ -155,7 +155,7 @@
 					lockedLetters={lockedLetters}
 					onSubmit={submitGuess}
 				/>
-				<p class="mt-1.5 text-center text-xs text-stone-400 dark:text-stone-500">
+				<p class="mt-1.5 text-center text-xs text-slate-400 dark:text-slate-500">
 					{normalizeGuess(guess).length} / {answerLength} letters
 					{#if attempts > 0}&middot; {attempts} attempt{attempts === 1 ? '' : 's'}{/if}
 				</p>
@@ -166,7 +166,7 @@
 			</Button>
 
 			<div class="space-y-2">
-				<p class="text-xs font-semibold uppercase tracking-wide text-stone-400 dark:text-stone-500">Hints</p>
+				<p class="text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">Hints</p>
 				<div class="flex flex-wrap gap-2">
 					{#each hintKinds as kind (kind)}
 						<button
@@ -177,7 +177,7 @@
 								kind
 							]
 								? HINT_COLORS[kind]
-								: 'bg-stone-200 text-stone-700 hover:bg-stone-300 dark:bg-stone-800 dark:text-stone-200 dark:hover:bg-stone-700'}"
+								: 'bg-slate-200 text-slate-700 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700'}"
 						>
 							{hintFlags[kind] ? `${HINT_LABELS[kind]} ✓` : `Show ${HINT_LABELS[kind].toLowerCase()}`}
 						</button>
@@ -186,22 +186,22 @@
 						type="button"
 						onclick={revealLetter}
 						disabled={unrevealedCount <= 1}
-						class="cursor-pointer rounded-full bg-stone-200 px-3 py-1.5 text-xs font-semibold text-stone-700 transition hover:bg-stone-300 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-stone-800 dark:text-stone-200 dark:hover:bg-stone-700"
+						class="cursor-pointer rounded-full bg-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-300 disabled:cursor-not-allowed disabled:opacity-50 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
 					>
 						Reveal a letter
 					</button>
 				</div>
 				{#if Object.keys(lockedLetters).length > 0}
-					<p class="text-xs text-stone-400 dark:text-stone-500">
+					<p class="text-xs text-slate-400 dark:text-slate-500">
 						{Object.keys(lockedLetters).length} of {answerLength} letters revealed
 					</p>
 				{/if}
 			</div>
 
-			<div class="border-t border-stone-100 pt-4 dark:border-stone-800">
+			<div class="border-t border-slate-100 pt-4 dark:border-slate-800">
 				{#if confirmingReveal}
-					<div class="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-stone-100 p-3 dark:bg-stone-800/60">
-						<p class="text-sm text-stone-600 dark:text-stone-300">Reveal the answer? This will end the puzzle.</p>
+					<div class="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-slate-100 p-3 dark:bg-slate-800/60">
+						<p class="text-sm text-slate-600 dark:text-slate-300">Reveal the answer? This will end the puzzle.</p>
 						<div class="flex gap-2">
 							<Button variant="ghost" onclick={() => (confirmingReveal = false)}>Cancel</Button>
 							<Button variant="danger" onclick={revealAnswer}>Reveal</Button>
@@ -211,7 +211,7 @@
 					<button
 						type="button"
 						onclick={() => (confirmingReveal = true)}
-						class="text-sm font-medium text-stone-400 underline decoration-dotted underline-offset-4 transition hover:text-stone-600 dark:text-stone-500 dark:hover:text-stone-300"
+						class="text-sm font-medium text-slate-400 underline decoration-dotted underline-offset-4 transition hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300"
 					>
 						I give up — reveal the answer
 					</button>

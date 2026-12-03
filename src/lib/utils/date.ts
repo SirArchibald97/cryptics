@@ -1,11 +1,11 @@
-import type { Puzzle } from '$lib/types';
+import type { Puzzle } from "$lib/types";
 
 /** Today's date as YYYY-MM-DD, in the local timezone. */
 export function todayIso(): string {
 	const now = new Date();
 	const y = now.getFullYear();
-	const m = String(now.getMonth() + 1).padStart(2, '0');
-	const d = String(now.getDate()).padStart(2, '0');
+	const m = String(now.getMonth() + 1).padStart(2, "0");
+	const d = String(now.getDate()).padStart(2, "0");
 	return `${y}-${m}-${d}`;
 }
 
@@ -30,18 +30,17 @@ export function unlockedPuzzles(puzzles: Puzzle[], today = todayIso()): Puzzle[]
 }
 
 export function formatDate(iso: string): string {
-	const [y, m, d] = iso.split('-').map(Number);
+	const [y, m, d] = iso.split("-").map(Number);
 	const date = new Date(y, m - 1, d);
-	return date.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+	return date.toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" });
 }
 
 export function formatDateLong(iso: string): string {
-	const [y, m, d] = iso.split('-').map(Number);
+	const [y, m, d] = iso.split("-").map(Number);
 	const date = new Date(y, m - 1, d);
 	return date.toLocaleDateString(undefined, {
-		weekday: 'long',
-		month: 'long',
-		day: 'numeric',
-		year: 'numeric'
+		day: "numeric",
+		month: "long",
+		year: "numeric",
 	});
 }

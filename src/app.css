@@ -6,6 +6,7 @@
 @theme {
 	--font-display: 'Fraunces', ui-serif, Georgia, serif;
 	--font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--font-festive: 'Mountains of Christmas', cursive;
 }
 
 @layer base {
@@ -42,4 +43,31 @@
 
 .animate-shake {
 	animation: shake 0.4s ease-in-out;
+}
+
+@keyframes snowfall {
+	0% {
+		transform: translateY(-10vh) translateX(0);
+		opacity: 0;
+	}
+	10% {
+		opacity: var(--flake-opacity, 0.5);
+	}
+	100% {
+		transform: translateY(110vh) translateX(var(--drift, 20px));
+		opacity: 0;
+	}
+}
+
+.snowflake {
+	position: absolute;
+	top: -10vh;
+	animation: snowfall linear infinite;
+	will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.snowfall-layer {
+		display: none;
+	}
 }

@@ -158,8 +158,8 @@
 					)
 						? 'border-amber-400 bg-amber-100 text-amber-800 dark:border-amber-600 dark:bg-amber-950/50 dark:text-amber-200'
 						: invalid
-							? 'border-red-400 bg-red-50 text-stone-900 focus:border-amber-600 dark:border-red-600 dark:bg-red-950/40 dark:text-stone-50'
-							: 'border-stone-200 bg-stone-50 text-stone-900 focus:border-amber-600 dark:border-stone-700 dark:bg-stone-800/60 dark:text-stone-50'}"
+							? 'border-red-400 bg-red-50 text-slate-900 focus:border-green-600 dark:border-red-600 dark:bg-red-950/40 dark:text-slate-50'
+							: 'border-slate-200 bg-slate-50 text-slate-900 focus:border-green-600 dark:border-slate-700 dark:bg-slate-800/60 dark:text-slate-50'}"
 				/>
 			{/each}
 		</div>

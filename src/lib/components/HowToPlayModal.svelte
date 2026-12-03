@@ -16,43 +16,43 @@
 </script>
 
 <Modal bind:open title="How to play">
-	<div class="space-y-4 text-sm text-stone-600 dark:text-stone-300">
+	<div class="space-y-4 text-sm text-slate-600 dark:text-slate-300">
 		<p>
-			Every clue hides a <strong class="text-stone-900 dark:text-stone-50">definition</strong> (a plain synonym) and
-			<strong class="text-stone-900 dark:text-stone-50">wordplay</strong> that builds the same answer a different way.
+			Every clue hides a <strong class="text-slate-900 dark:text-slate-50">definition</strong> (a plain synonym) and
+			<strong class="text-slate-900 dark:text-slate-50">wordplay</strong> that builds the same answer a different way.
 			The number in brackets tells you how many letters to expect.
 		</p>
-		<p>Fill in the boxes, hit <strong class="text-stone-900 dark:text-stone-50">Guess</strong>, and wait for green.</p>
+		<p>Fill in the boxes, hit <strong class="text-slate-900 dark:text-slate-50">Guess</strong>, and wait for green.</p>
 		<div>
 			<p class="mb-1.5">
 				Stuck? Three one-time hints highlight a part of the clue right where it lives:
 			</p>
 			<ul class="ml-1 space-y-1">
 				<li class="flex items-center gap-2">
-					<span class="h-2.5 w-2.5 shrink-0 rounded-full bg-purple-400 dark:bg-purple-500"></span>
-					<strong class="text-stone-900 dark:text-stone-50">Indicator</strong> — the word that signals the wordplay type.
+					<span class="h-2.5 w-2.5 shrink-0 rounded-full bg-red-400 dark:bg-red-500"></span>
+					<strong class="text-slate-900 dark:text-slate-50">Indicator</strong> — the word that signals the wordplay type.
 				</li>
 				<li class="flex items-center gap-2">
-					<span class="h-2.5 w-2.5 shrink-0 rounded-full bg-yellow-400 dark:bg-yellow-500"></span>
-					<strong class="text-stone-900 dark:text-stone-50">Fodder</strong> — the raw material the wordplay works on.
+					<span class="h-2.5 w-2.5 shrink-0 rounded-full bg-green-400 dark:bg-green-500"></span>
+					<strong class="text-slate-900 dark:text-slate-50">Fodder</strong> — the raw material the wordplay works on.
 				</li>
 				<li class="flex items-center gap-2">
-					<span class="h-2.5 w-2.5 shrink-0 rounded-full bg-sky-400 dark:bg-sky-500"></span>
-					<strong class="text-stone-900 dark:text-stone-50">Definition</strong> — the plain-English synonym for the answer.
+					<span class="h-2.5 w-2.5 shrink-0 rounded-full bg-amber-400 dark:bg-amber-500"></span>
+					<strong class="text-slate-900 dark:text-slate-50">Definition</strong> — the plain-English synonym for the answer.
 				</li>
 			</ul>
 			<p class="mt-1.5">
-				Each can only be used once, in any order. Still stuck? <strong class="text-stone-900 dark:text-stone-50">Reveal a letter</strong>
+				Each can only be used once, in any order. Still stuck? <strong class="text-slate-900 dark:text-slate-50">Reveal a letter</strong>
 				as many times as you like, right up until only one letter is left — at that point it's guess or give up. Every
 				hint used counts against you, so use them freely once you're truly stuck.
 			</p>
 		</div>
 		<div>
-			<p class="mb-2 font-semibold text-stone-900 dark:text-stone-50">Common clue types</p>
+			<p class="mb-2 font-semibold text-slate-900 dark:text-slate-50">Common clue types</p>
 			<dl class="space-y-1.5">
 				{#each clueTypes as [name, desc] (name)}
 					<div class="flex flex-col sm:flex-row sm:gap-2">
-						<dt class="shrink-0 font-medium text-stone-800 dark:text-stone-100">{name}:</dt>
+						<dt class="shrink-0 font-medium text-slate-800 dark:text-slate-100">{name}:</dt>
 						<dd>{desc}</dd>
 					</div>
 				{/each}

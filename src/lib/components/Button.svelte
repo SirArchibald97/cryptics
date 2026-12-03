@@ -24,13 +24,13 @@
 
 	const variants: Record<Variant, string> = {
 		primary:
-			'bg-amber-700 text-white hover:bg-amber-800 dark:bg-amber-600 dark:text-stone-950 dark:hover:bg-amber-500',
+			'bg-green-700 text-white hover:bg-green-800 dark:bg-green-600 dark:text-slate-950 dark:hover:bg-green-500',
 		secondary:
-			'bg-stone-200 text-stone-800 hover:bg-stone-300 dark:bg-stone-800 dark:text-stone-100 dark:hover:bg-stone-700',
+			'bg-slate-200 text-slate-800 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700',
 		ghost:
-			'text-stone-600 hover:bg-stone-200/60 dark:text-stone-300 dark:hover:bg-stone-800',
+			'text-slate-600 hover:bg-slate-200/60 dark:text-slate-300 dark:hover:bg-slate-800',
 		danger:
-			'bg-red-700 text-white hover:bg-red-800 dark:bg-red-600 dark:text-stone-950 dark:hover:bg-red-500'
+			'bg-red-700 text-white hover:bg-red-800 dark:bg-red-600 dark:text-slate-950 dark:hover:bg-red-500'
 	};
 </script>
 

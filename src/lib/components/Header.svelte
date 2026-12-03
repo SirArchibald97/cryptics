@@ -5,13 +5,13 @@
 	let showHelp = $state(false);
 
 	const iconBtn =
-		'flex items-center justify-center rounded-full p-2 text-stone-600 transition hover:bg-stone-200/60 hover:text-stone-900 dark:text-stone-300 dark:hover:bg-stone-800 dark:hover:text-stone-50';
+		'flex items-center justify-center rounded-full p-2 text-slate-600 transition hover:bg-slate-200/60 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-slate-50';
 </script>
 
-<header class="sticky top-0 z-30 border-b border-stone-200 bg-stone-50/90 backdrop-blur dark:border-stone-800 dark:bg-stone-950/90">
+<header class="sticky top-0 z-30 border-b border-slate-200 bg-slate-50/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
 	<div class="mx-auto flex max-w-2xl items-center justify-between px-4 py-3 sm:px-6">
-		<a href="/" class="font-display text-xl font-semibold tracking-tight text-stone-900 dark:text-stone-50">
-			Cryptics
+		<a href="/" class="flex items-center gap-1.5 font-festive text-2xl font-bold tracking-tight text-red-700 dark:text-red-400">
+			<span aria-hidden="true">🎄</span> Cryptics
 		</a>
 
 		<nav class="flex items-center gap-1">

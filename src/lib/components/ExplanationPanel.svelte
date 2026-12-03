@@ -25,7 +25,7 @@
 			<p class="text-sm font-semibold">Solved!</p>
 		</div>
 	{:else}
-		<div class="flex items-center gap-2 rounded-xl bg-stone-100 px-4 py-3 text-stone-600 dark:bg-stone-800/60 dark:text-stone-300">
+		<div class="flex items-center gap-2 rounded-xl bg-slate-100 px-4 py-3 text-slate-600 dark:bg-slate-800/60 dark:text-slate-300">
 			<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0">
 				<circle cx="12" cy="12" r="9" />
 				<line x1="12" y1="8" x2="12" y2="12.5" />
@@ -35,16 +35,16 @@
 		</div>
 	{/if}
 
-	<div class="rounded-xl border border-stone-200 bg-stone-50 p-5 text-center dark:border-stone-800 dark:bg-stone-900/60">
-		<p class="text-xs font-semibold uppercase tracking-wide text-stone-400 dark:text-stone-500">Answer</p>
-		<p class="mt-1 font-display text-2xl font-bold tracking-wide text-stone-900 dark:text-stone-50">
+	<div class="rounded-xl border border-slate-200 bg-slate-50 p-5 text-center dark:border-slate-800 dark:bg-slate-900/60">
+		<p class="text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">Answer</p>
+		<p class="mt-1 font-display text-2xl font-bold tracking-wide text-slate-900 dark:text-slate-50">
 			{puzzle.answer}
 		</p>
 
-		<div class="mx-auto my-4 h-px w-16 bg-stone-200 dark:bg-stone-800"></div>
+		<div class="mx-auto my-4 h-px w-16 bg-slate-200 dark:bg-slate-800"></div>
 
-		<p class="text-xs font-semibold uppercase tracking-wide text-stone-400 dark:text-stone-500">Explanation</p>
-		<p class="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-300">
+		<p class="text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500">Explanation</p>
+		<p class="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
 			{puzzle.explanation}
 		</p>
 	</div>

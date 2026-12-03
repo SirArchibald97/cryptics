@@ -2,6 +2,150 @@ import type { Puzzle } from "$lib/types";
 
 export const puzzles: Puzzle[] = [
 	{
+		id: "2026-12-14",
+		clue: "Rats, back to finding a lead actor. (4)",
+		answer: "STAR",
+		hints: {
+			indicator: ["back"],
+			fodder: ["Rats"],
+			definition: ["lead actor"],
+		},
+		explanation: "'Back' signals a reversal: 'Rats' backwards is STAR, which is a lead actor.",
+	},
+	{
+		id: "2026-12-15",
+		clue: "Warm tone kittens, fluffy enough to warm my hands. (7)",
+		answer: "MITTENS",
+		hints: {
+			indicator: ["tone"],
+			fodder: ["kittens"],
+			definition: ["warm my hands"],
+		},
+		explanation:
+			"'Tone' signals a homophone of 'kittens', which is MITTENS, which are used to warm my hands.",
+	},
+	{
+		id: "2026-12-16",
+		clue: "He was crazy, silent and glittered like decoration. (6)",
+		answer: "TINSEL",
+		hints: {
+			indicator: ["crazy"],
+			fodder: ["silent"],
+			definition: ["glittered like decoration"],
+		},
+		explanation: "'Crazy' signals an anagram: 'silent' rearranges to TINSEL.",
+	},
+	{
+		id: "2026-12-17",
+		clue: "Found ornaments belonging to you. (4)",
+		answer: "NAME",
+		hints: {
+			indicator: ["Found"],
+			fodder: ["ornaments"],
+			definition: ["belonging to you"],
+		},
+		explanation:
+			"'Found' signals a hidden word: 'ornaments' contains NAME, which is belonging to you.",
+	},
+	{
+		id: "2026-12-18",
+		clue: 'First of December, I can\'t kill Ebeneezer "No-Frills" Scrooge. (4)',
+		answer: "DICKENS",
+		hints: {
+			indicator: ["First"],
+			fodder: ['December, I can\'t kill Ebeneezer "No-Frills" Scrooge'],
+			definition: ["Ebeneezer Scrooge"],
+		},
+		explanation:
+			"'First' signals to take the first letters of 'December, I can\'t kill Ebeneezer \"No-Frills\" Scrooge', which spells DICKENS, the author of the story featuring Ebeneezer Scrooge.",
+	},
+	{
+		id: "2026-12-19",
+		clue: "No no no, Santa doesn't sound like that! (6)",
+		answer: "HO HO HO",
+		hints: {
+			indicator: ["sound like"],
+			fodder: ["No no no"],
+			definition: ["Santa"],
+		},
+		explanation:
+			"'Sound like' signals a homophone of 'No no no', which is HO HO HO, the sound Santa makes.",
+	},
+	{
+		id: "2026-12-20",
+		clue: "Inside celebrations without naughty children, perfection. (4)",
+		answer: "BRAT",
+		hints: {
+			indicator: ["Inside"],
+			fodder: ["celebrations"],
+			definition: ["naughty children"],
+		},
+		explanation:
+			"'Inside' signals a hidden word: 'celebrations' contains BRAT, which refers to naughty children.",
+	},
+	{
+		id: "2026-12-21",
+		clue: "Without Love Actually, Christmas isn't as beautiful. (6)",
+		answer: "LOVELY",
+		hints: {
+			indicator: ["Without"],
+			fodder: ["Love Actually"],
+			definition: ["as beautiful"],
+		},
+		explanation:
+			"'Without' signals to remove 'Love Actually' from the phrase, leaving LOVELY, which means as beautiful.",
+	},
+	{
+		id: "2026-12-22",
+		clue: "A bare marshmallow, simplistic at best. (7)",
+		answer: "SHALLOW",
+		hints: {
+			indicator: ["bare"],
+			fodder: ["marshmallow"],
+			definition: ["simplistic"],
+		},
+		explanation:
+			"'Bare' signals a hidden word: 'marshmallow' contains SHALLOW, which means simplistic.",
+	},
+	{
+		id: "2026-12-23",
+		clue: "Finally push onto small, ornamental, prickly plant. (5)",
+		answer: "HOLLY",
+		hints: {
+			indicator: ["Finally"],
+			fodder: ["push onto small, ornamental, prickly"],
+			definition: ["plant"],
+		},
+		explanation:
+			"'Finally' signals to take the last letters of 'push onto small, ornamental, prickly', which spells HOLLY, a type of plant.",
+	},
+	{
+		id: "2026-12-24",
+		clue: "Chicken gizzard sounds horrible, I'd rather sleep in the snow! (8)",
+		answer: "BLIZZARD",
+		hints: {
+			indicator: ["sounds"],
+			fodder: ["gizzard"],
+			definition: ["snow"],
+		},
+		explanation:
+			"'Sounds' signals a homophone of 'gizzard', which is BLIZZARD, a type of snowstorm.",
+	},
+	{
+		id: "2026-12-25",
+		clue: "Santa's helper seen in little flowers. (3)",
+		answer: "ELF",
+		hints: {
+			indicator: ["seen in"],
+			fodder: ["little flowers"],
+			definition: ["Santa's helper"],
+		},
+		explanation:
+			"'Seen in' signals a hidden word: 'little flowers' contains ELF, which is Santa's helper.",
+	},
+
+	/*
+    {
 		id: "2026-08-30",
 		clue: "The heart of competition breaks people exponentially, however small. (6)",
 		answer: "PETITE",
@@ -345,4 +489,5 @@ export const puzzles: Puzzle[] = [
 		explanation:
 			"'minus' signals to get rid of letters including 'T' from 'till Nessie' getting ILLNESS",
 	},
+    */
 ];

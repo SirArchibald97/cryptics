@@ -4,7 +4,7 @@
  * for something, whatever it ends up being.
  */
 export const prize = {
-	title: "You've completed the whole calendar! \u{1F3C6}",
+	title: "You've opened every door! \u{1F384}",
 	message:
-		'Every clue, opened. Go find whoever set this calendar up — you’ve earned the prize.'
+		'Every clue, solved or revealed. Go find whoever set this calendar up — you’ve earned your Christmas prize.'
 };
