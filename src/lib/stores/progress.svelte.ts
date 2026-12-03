@@ -3,7 +3,7 @@ import { untrack } from 'svelte';
 import type { ProgressStore, PuzzleRecord } from '$lib/types';
 import { puzzles } from '$lib/data/puzzles';
 
-const STORAGE_KEY = 'cryptics:progress:v1';
+const STORAGE_KEY = 'cryptics:christmas:progress:v1';
 
 function loadInitial(): ProgressStore {
 	if (!browser) return {};

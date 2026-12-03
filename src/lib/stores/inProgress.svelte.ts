@@ -1,7 +1,7 @@
 import { browser } from '$app/environment';
 import { untrack } from 'svelte';
 
-const STORAGE_KEY = 'cryptics:inprogress:v1';
+const STORAGE_KEY = 'cryptics:christmas:inprogress:v1';
 
 export interface HintFlags {
 	indicator: boolean;
