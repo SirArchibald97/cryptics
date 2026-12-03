@@ -93,7 +93,7 @@ export const puzzles: Puzzle[] = [
 			definition: ["as beautiful"],
 		},
 		explanation:
-			"'Without' signals to remove 'Love Actually' from the phrase, leaving LOVELY, which means as beautiful.",
+			"'Without' signals to remove part of 'Love Actually', leaving LOVELY, which means as beautiful.",
 	},
 	{
 		id: "2026-12-22",
